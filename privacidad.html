@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Política de privacidad – MemoPaw</title><link rel="stylesheet" href="estilo.css"></head>
+<body><header><a href="index.html">🐾 MemoPaw</a></header><main>
+<h1>Política de privacidad de MemoPaw</h1>
+<p><strong>Vigente desde:</strong> 28 de noviembre de 2026 · Versión de la app: 1.0.0 (Android)</p>
+<div class="nota"><strong>En resumen:</strong> todo lo que cargás en MemoPaw queda guardado <strong>solo en tu teléfono</strong>, y lo que cargás en la app queda <strong>cifrado</strong>. MemoPaw no tiene servidores, no tiene permiso para usar internet, no envía tus datos a nadie, no tiene publicidad activa y no usa herramientas de análisis, estadísticas ni seguimiento.</div>
+
+<h2>1. Quién es responsable</h2>
+<p>MemoPaw es desarrollada por Merkaba Estudio, Argentina. Para consultas sobre privacidad o sobre esta política escribí a <span class="pendiente">[CORREO DE CONTACTO]</span>.</p>
+
+<h2>2. Qué datos cargás en la app</h2>
+<ul>
+<li><strong>Tu perfil:</strong> nombre, apellido, DNI (opcional), fecha de nacimiento, celular, correo electrónico, domicilio, localidad, provincia, código postal y foto (opcional). También tu preferencia de notificaciones y la fecha en que aceptaste los términos y el tratamiento de datos.</li>
+<li><strong>Contacto alternativo (opcional):</strong> nombre, celular y relación de una persona de confianza, junto con los dos consentimientos que confirmás al cargarlo y su fecha.</li>
+<li><strong>Tus mascotas:</strong> nombre, especie, raza, sexo, fecha de nacimiento o edad aproximada, color, tamaño, microchip u otra identificación, fecha de adopción, peso, castración, alergias, medicación, observaciones, alimentación y cuidados, datos del veterinario (nombre, clínica, teléfono, dirección y notas) y fotos.</li>
+<li><strong>Vacunación:</strong> vacunas y dosis (nombre, tipo, fechas, estado, veterinario, observaciones y configuración del recordatorio) y sus certificados (imagen o PDF).</li>
+<li><strong>Tu contraseña:</strong> no se guarda. Se usa solo para proteger la llave que cifra tus datos. La app guarda la cantidad de intentos fallidos para bloquear el ingreso por un rato después de varios errores.</li>
+</ul>
+
+<h2>3. Para qué se usan</h2>
+<p>Solo para que la app funcione en tu teléfono: mostrar tu información y la de tus mascotas, llevar el historial de vacunación y programar los recordatorios que vos configures. El correo electrónico hoy no se usa para nada (ver punto 9).</p>
+
+<h2>4. Dónde se guardan y cómo se protegen</h2>
+<ul>
+<li><strong>Solo en tu teléfono.</strong> MemoPaw no tiene servidores ni cuentas en internet, y la app no tiene el permiso de Android para conectarse a internet.</li>
+<li><strong>Cifrado:</strong> tus datos se cifran con AES-256-GCM usando una llave aleatoria creada en tu teléfono. Esa llave se protege con tu contraseña (PBKDF2-SHA-256) y, si activás la huella, también con una llave del almacén seguro de Android (Android Keystore). Además, Android vuelve a cifrar lo guardado con una llave propia del Keystore.</li>
+<li><strong>Mientras la usás:</strong> la llave que abre tus datos queda solo en la memoria del teléfono y se borra cuando MemoPaw se bloquea (por ejemplo, al salir de la app).</li>
+<li><strong>Fotos y certificados:</strong> se guardan cifrados en la carpeta privada de MemoPaw y no aparecen en la galería. Las fotos y los certificados en imagen se procesan antes de guardarse, y eso elimina sus datos ocultos, incluida la ubicación (GPS). Los certificados en PDF se guardan tal como los adjuntás, cifrados.</li>
+<li><strong>Copias de seguridad:</strong> los datos de MemoPaw <strong>no</strong> se incluyen en las copias de seguridad en la nube ni en la transferencia a otro teléfono.</li>
+</ul>
+<p><strong>Información que se guarda sin el cifrado de MemoPaw</strong>, siempre dentro de la carpeta privada de la app, a la que otras apps no pueden acceder:</p>
+<ul>
+<li><strong>Recordatorios programados:</strong> para avisarte aunque la app esté cerrada o después de reiniciar el teléfono, el componente de notificaciones guarda el texto de cada aviso: nombre de la mascota, vacuna, número de dosis y fecha. Ese texto se borra cuando el aviso se cancela o se descarta, y al eliminar la dosis, la mascota o tu cuenta.</li>
+<li><strong>Al abrir un certificado PDF:</strong> MemoPaw crea una copia temporal sin cifrar para poder pasársela a la app que elijas para verlo. Esa copia se borra cuando MemoPaw se bloquea.</li>
+<li><strong>Al sacar una foto:</strong> la cámara de Android deja la foto original en una carpeta temporal de MemoPaw. Se borra en cuanto la foto se entrega a la app, que guarda solo la versión cifrada.</li>
+</ul>
+
+<h2>5. Con quién se comparten</h2>
+<p>Con nadie. MemoPaw no envía datos a servidores propios ni de terceros.</p>
+<ul>
+<li><strong>Certificados en PDF:</strong> solo si vos elegís abrir uno, Android te muestra las apps disponibles y el archivo va a la que elijas. Esa acción la iniciás vos, y lo que haga esa app con el archivo depende de ella y de su propia política.</li>
+<li><strong>Cámara y galería:</strong> cuando elegís sacar o adjuntar una foto o un certificado, se usan la cámara y el selector de archivos del propio Android. MemoPaw recibe solo la foto o el archivo que elegís.</li>
+<li><strong>Funciones de tu teléfono:</strong> el teclado, el autocompletado, las capturas de pantalla y la vista de apps recientes son funciones de Android y de los servicios que tengas configurados, no de MemoPaw.</li>
+</ul>
+
+<h2>6. Permisos de Android que usa</h2>
+<ul>
+<li><strong>Notificaciones</strong> (<code>POST_NOTIFICATIONS</code>): para los recordatorios de vacunación. Se pide cuando activás un recordatorio. Podés negarlo: la app sigue funcionando, sin recordatorios.</li>
+<li><strong>Biometría</strong> (<code>USE_BIOMETRIC</code>, <code>USE_FINGERPRINT</code>): para ingresar con tu huella, si lo activás.</li>
+<li><strong>Iniciar al encender el teléfono</strong> (<code>RECEIVE_BOOT_COMPLETED</code>): para volver a programar los recordatorios después de reiniciar.</li>
+<li><strong>Mantener activo el teléfono un instante</strong> (<code>WAKE_LOCK</code>): para poder mostrar un recordatorio aunque el teléfono esté en reposo.</li>
+</ul>
+<p>MemoPaw <strong>no</strong> pide permiso de cámara, fotos, almacenamiento, ubicación, contactos, micrófono ni internet. Tampoco usa alarmas exactas, así que un recordatorio puede llegar algunos minutos después de la hora configurada.</p>
+
+<h2>7. Notificaciones</h2>
+<p>Cada recordatorio muestra en la barra de notificaciones el nombre de la mascota, la vacuna y la fecha. MemoPaw marca sus avisos como privados para que Android oculte esos detalles en la pantalla bloqueada, según la configuración de pantalla bloqueada de tu teléfono. Al eliminar una dosis, una mascota o tu cuenta, se quitan también los avisos de MemoPaw que ya estuvieran en la barra. Las notificaciones de otras apps no se tocan.</p>
+
+<h2>8. Huella digital</h2>
+<p>La huella la valida Android. MemoPaw nunca recibe, lee ni guarda tu huella: solo recibe si fue válida o no. Para ingresar con huella se usa una llave del Android Keystore que exige una huella de seguridad fuerte, que no puede salir del teléfono y que deja de valer si cambiás las huellas registradas.</p>
+
+<h2>9. Contacto alternativo y recuperación de contraseña</h2>
+<p>El contacto alternativo es opcional. En esta versión MemoPaw no le envía ningún mensaje ni le da acceso a tu cuenta: sus datos quedan guardados para una futura función de avisos sobre el cuidado de tus mascotas. Antes de cargarlo, tenés que contar con el consentimiento de esa persona.</p>
+<p>La recuperación de contraseña por correo electrónico todavía no está disponible. Si se incorpora, esta política se actualizará antes de que empiece a funcionar.</p>
+
+<h2>10. Cuánto tiempo se conservan y cómo borrarlos</h2>
+<p>Los datos se conservan en tu teléfono hasta que los borres:</p>
+<ul>
+<li><strong>Eliminar una mascota</strong> borra su ficha, sus fotos, sus vacunas y dosis, sus certificados y sus recordatorios.</li>
+<li><strong>Eliminar una dosis</strong> borra la dosis, su certificado y sus recordatorios.</li>
+<li><strong>Eliminar tu cuenta</strong> (<em>Mi perfil › Mi cuenta › Eliminar mi cuenta y mis datos</em>) borra todo: perfil, mascotas, fotos, certificados, recordatorios y la llave de la huella.</li>
+<li><strong>Desinstalar MemoPaw</strong> también borra todos sus datos del teléfono.</li>
+</ul>
+<p>Ver <a href="eliminar-cuenta.html">cómo eliminar tu cuenta y tus datos</a>.</p>
+
+<h2>11. Publicidad y seguimiento</h2>
+<p>La versión 1.0.0 <strong>no tiene publicidad activa</strong>: no muestra anuncios ni incluye componentes de publicidad. Tampoco usa herramientas de análisis, estadísticas, seguimiento ni reportes de errores. Si en una versión futura se incorporara publicidad, esta política se actualizará antes.</p>
+
+<h2>12. Menores de edad</h2>
+<p>MemoPaw está pensada para personas adultas responsables de sus mascotas.</p>
+
+<h2>13. Tus derechos</h2>
+<p>Como los datos están solo en tu teléfono, podés verlos, corregirlos y borrarlos vos mismo desde la app en cualquier momento. Para cualquier consulta podés escribir a la dirección del punto 1. Conforme a la Ley 25.326 de Protección de los Datos Personales, la Agencia de Acceso a la Información Pública es el órgano de control.</p>
+
+<h2>14. Cambios</h2>
+<p>Si esta política cambia, la nueva versión se publicará en esta página con su fecha de vigencia.</p>
+<p><a href="index.html">Información legal de MemoPaw</a> · <a href="eliminar-cuenta.html">Eliminar cuenta y datos</a></p>
+</main><footer>MemoPaw · Merkaba Estudio · Contacto: ver punto 1</footer></body></html>
